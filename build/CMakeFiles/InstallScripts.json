@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/s1dd/dev/better/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

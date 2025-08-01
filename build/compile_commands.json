@@ -1,0 +1,38 @@
+[
+{
+  "directory": "/home/s1dd/dev/better/build",
+  "command": "/sbin/c++  -I/home/s1dd/dev/better/include  -fsanitize=address -g -std=c++20 -o CMakeFiles/fleet_main.dir/main.cc.o -c /home/s1dd/dev/better/main.cc",
+  "file": "/home/s1dd/dev/better/main.cc",
+  "output": "CMakeFiles/fleet_main.dir/main.cc.o"
+},
+{
+  "directory": "/home/s1dd/dev/better/build",
+  "command": "/sbin/c++  -I/home/s1dd/dev/better/include  -fsanitize=address -g -std=c++20 -o CMakeFiles/fleet_main.dir/src/DBMan.cpp.o -c /home/s1dd/dev/better/src/DBMan.cpp",
+  "file": "/home/s1dd/dev/better/src/DBMan.cpp",
+  "output": "CMakeFiles/fleet_main.dir/src/DBMan.cpp.o"
+},
+{
+  "directory": "/home/s1dd/dev/better/build",
+  "command": "/sbin/c++  -I/home/s1dd/dev/better/include  -fsanitize=address -g -std=c++20 -o CMakeFiles/fleet_main.dir/src/VehicleRepo.cpp.o -c /home/s1dd/dev/better/src/VehicleRepo.cpp",
+  "file": "/home/s1dd/dev/better/src/VehicleRepo.cpp",
+  "output": "CMakeFiles/fleet_main.dir/src/VehicleRepo.cpp.o"
+},
+{
+  "directory": "/home/s1dd/dev/better/build",
+  "command": "/sbin/c++  -I/home/s1dd/dev/better/include  -fsanitize=address -g -std=c++20 -o CMakeFiles/fleet_main.dir/src/TelemetryRepo.cpp.o -c /home/s1dd/dev/better/src/TelemetryRepo.cpp",
+  "file": "/home/s1dd/dev/better/src/TelemetryRepo.cpp",
+  "output": "CMakeFiles/fleet_main.dir/src/TelemetryRepo.cpp.o"
+},
+{
+  "directory": "/home/s1dd/dev/better/build",
+  "command": "/sbin/c++  -I/home/s1dd/dev/better/include  -fsanitize=address -g -std=c++20 -o CMakeFiles/fleet_main.dir/src/AlertService.cpp.o -c /home/s1dd/dev/better/src/AlertService.cpp",
+  "file": "/home/s1dd/dev/better/src/AlertService.cpp",
+  "output": "CMakeFiles/fleet_main.dir/src/AlertService.cpp.o"
+},
+{
+  "directory": "/home/s1dd/dev/better/build",
+  "command": "/sbin/c++  -I/home/s1dd/dev/better/include  -fsanitize=address -g -std=c++20 -o CMakeFiles/fleet_main.dir/src/Analytics.cpp.o -c /home/s1dd/dev/better/src/Analytics.cpp",
+  "file": "/home/s1dd/dev/better/src/Analytics.cpp",
+  "output": "CMakeFiles/fleet_main.dir/src/Analytics.cpp.o"
+}
+]
