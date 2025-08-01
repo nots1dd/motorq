@@ -1,3 +1,0 @@
-/home/s1dd/dev/better/build/CMakeFiles/fleet_main.dir
-/home/s1dd/dev/better/build/CMakeFiles/edit_cache.dir
-/home/s1dd/dev/better/build/CMakeFiles/rebuild_cache.dir
